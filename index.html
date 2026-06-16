@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexAgent — Universal AI Agent</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%237F77DD'/><text y='.9em' font-size='70' x='15'>🤖</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Landing Page -->
+<div id="landing">
+  <nav class="nav">
+    <div class="nav-logo">
+      <div class="logo-icon"><i class="ti ti-robot"></i></div>
+      <span>NexAgent</span>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#" onclick="openApp()">Sign in</a>
+    </div>
+    <button class="btn-primary" onclick="openApp()">Try free →</button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">🚀 Now in public beta</div>
+    <h1>Your universal<br><span class="gradient-text">AI Agent</span></h1>
+    <p class="hero-sub">One agent that searches the web, writes code, analyzes files, drafts emails, translates, and automates any task — all in one place.</p>
+    <div class="hero-cta">
+      <button class="btn-primary btn-lg" onclick="openApp()">Start for free</button>
+      <button class="btn-ghost btn-lg" onclick="openApp()">▶ Watch demo</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>9+</strong><span>Built-in tools</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>∞</strong><span>Task types</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>24/7</strong><span>Always online</span></div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="section-label">What NexAgent can do</div>
+    <h2 class="section-title">Every tool you need, in one agent</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon purple"><i class="ti ti-world"></i></div>
+        <h3>Web Search</h3>
+        <p>Real-time web research with source synthesis and citations</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon teal"><i class="ti ti-code"></i></div>
+        <h3>Code Runner</h3>
+        <p>Write, execute and debug Python, JS, and more — instantly</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon coral"><i class="ti ti-file-text"></i></div>
+        <h3>File Analysis</h3>
+        <p>Upload PDFs, Word docs, CSVs — get instant insights</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon blue"><i class="ti ti-mail"></i></div>
+        <h3>Email Drafting</h3>
+        <p>Professional emails written and ready to send in seconds</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon green"><i class="ti ti-chart-bar"></i></div>
+        <h3>Data Analysis</h3>
+        <p>Charts, trends, and insights from any dataset you provide</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon amber"><i class="ti ti-language"></i></div>
+        <h3>Translation</h3>
+        <p>Translate text and documents across 100+ languages</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon pink"><i class="ti ti-report-search"></i></div>
+        <h3>Deep Research</h3>
+        <p>Multi-source research reports compiled in minutes</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon purple"><i class="ti ti-plug"></i></div>
+        <h3>API Connect</h3>
+        <p>Connect your own APIs and automate workflows end-to-end</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon teal"><i class="ti ti-brain"></i></div>
+        <h3>Agent Memory</h3>
+        <p>Remembers your preferences and context across all sessions</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <div class="section-label">Simple pricing</div>
+    <h2 class="section-title">Start free, scale when ready</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">$29<span>/mo</span></div>
+        <div class="plan-desc">Perfect for individuals</div>
+        <ul class="plan-features">
+          <li><i class="ti ti-check"></i>100 messages/day</li>
+          <li><i class="ti ti-check"></i>Web search + Code runner</li>
+          <li><i class="ti ti-check"></i>File analysis (up to 5MB)</li>
+          <li><i class="ti ti-check"></i>Email drafting</li>
+          <li><i class="ti ti-x muted"></i>API Connect</li>
+          <li><i class="ti ti-x muted"></i>Priority support</li>
+        </ul>
+        <button class="btn-outline" onclick="openApp()">Get started</button>
+      </div>
+      <div class="pricing-card featured">
+        <div class="popular-badge">Most popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">$99<span>/mo</span></div>
+        <div class="plan-desc">For power users & teams</div>
+        <ul class="plan-features">
+          <li><i class="ti ti-check"></i>Unlimited messages</li>
+          <li><i class="ti ti-check"></i>All 9 tools unlocked</li>
+          <li><i class="ti ti-check"></i>File analysis (up to 50MB)</li>
+          <li><i class="ti ti-check"></i>API Connect</li>
+          <li><i class="ti ti-check"></i>Agent memory & context</li>
+          <li><i class="ti ti-check"></i>Priority support</li>
+        </ul>
+        <button class="btn-primary" onclick="openApp()">Get Pro →</button>
+      </div>
+      <div class="pricing-card">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price">$499<span>/mo</span></div>
+        <div class="plan-desc">For large organizations</div>
+        <ul class="plan-features">
+          <li><i class="ti ti-check"></i>Everything in Pro</li>
+          <li><i class="ti ti-check"></i>Custom AI fine-tuning</li>
+          <li><i class="ti ti-check"></i>SSO & team management</li>
+          <li><i class="ti ti-check"></i>Dedicated infrastructure</li>
+          <li><i class="ti ti-check"></i>SLA guarantee</li>
+          <li><i class="ti ti-check"></i>24/7 dedicated support</li>
+        </ul>
+        <button class="btn-outline" onclick="openApp()">Contact sales</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">
+      <div class="logo-icon" style="width:22px;height:22px;font-size:12px"><i class="ti ti-robot"></i></div>
+      NexAgent
+    </div>
+    <p>© 2026 NexAgent. Built with Claude AI.</p>
+  </footer>
+</div>
+
+<!-- App -->
+<div id="appview" style="display:none">
+  <div class="topbar">
+    <div class="nav-logo" style="gap:8px">
+      <div class="logo-icon"><i class="ti ti-robot"></i></div>
+      <span style="font-size:15px;font-weight:500">NexAgent</span>
+    </div>
+    <div class="topbar-center">
+      <button class="mode-btn active" onclick="setMode(this)">Chat</button>
+      <button class="mode-btn" onclick="setMode(this)">Autopilot</button>
+      <button class="mode-btn" onclick="setMode(this)">Workflow</button>
+      <button class="mode-btn" onclick="setMode(this)">Memory</button>
+    </div>
+    <div class="topbar-right">
+      <div class="online-dot"></div>
+      <span class="online-label">Online</span>
+      <span class="plan-badge">Pro</span>
+      <button class="btn-ghost" style="font-size:12px;padding:5px 10px" onclick="backToLanding()">← Home</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="sidebar">
+      <div class="sidebar-section">Tools</div>
+      <div class="tool-item active" onclick="activateTool(this)"><i class="ti ti-world"></i>Web Search<span class="tool-badge green">On</span></div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-code"></i>Code Runner<span class="tool-badge green">On</span></div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-file-text"></i>File Analysis<span class="tool-badge green">On</span></div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-photo"></i>Image Gen<span class="tool-badge amber">Beta</span></div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-mail"></i>Email Draft</div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-calendar"></i>Calendar</div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-chart-bar"></i>Data Analysis</div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-language"></i>Translate</div>
+      <div class="tool-item" onclick="activateTool(this)"><i class="ti ti-plug"></i>API Connect</div>
+
+      <div class="sidebar-section" style="margin-top:8px">Quick Tasks</div>
+      <div class="quick-actions">
+        <button class="quick-btn" onclick="quickPrompt('Summarize the latest industry news for me')"><i class="ti ti-news"></i>News digest</button>
+        <button class="quick-btn" onclick="quickPrompt('Write a professional email for me')"><i class="ti ti-mail-forward"></i>Draft email</button>
+        <button class="quick-btn" onclick="quickPrompt('Analyze some data and give me insights')"><i class="ti ti-chart-dots"></i>Analyze data</button>
+        <button class="quick-btn" onclick="quickPrompt('Write and run Python code to solve a problem')"><i class="ti ti-terminal"></i>Run code</button>
+        <button class="quick-btn" onclick="quickPrompt('Do deep research on a topic and give me a report')"><i class="ti ti-report-search"></i>Deep research</button>
+      </div>
+    </div>
+
+    <div class="chat-area">
+      <div class="chat-header">
+        <div class="avatar-sm agent-av"><i class="ti ti-robot" style="font-size:12px"></i></div>
+        <h2 style="font-size:14px;font-weight:500">Universal AI Agent</h2>
+        <div class="agent-chips">
+          <span class="chip active-chip" onclick="toggleChip(this)">🔍 Web</span>
+          <span class="chip active-chip" onclick="toggleChip(this)">💻 Code</span>
+          <span class="chip active-chip" onclick="toggleChip(this)">📄 Files</span>
+          <span class="chip" onclick="toggleChip(this)">📧 Email</span>
+          <span class="chip" onclick="toggleChip(this)">🌐 Translate</span>
+        </div>
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="msg">
+          <div class="avatar-sm agent-av"><i class="ti ti-robot" style="font-size:12px"></i></div>
+          <div class="bubble">
+            Hello! I'm NexAgent — your Universal AI Agent. I can search the web, write and run code, analyze files, draft emails, translate, and much more.<br><br>
+            What would you like to accomplish today?
+          </div>
+        </div>
+      </div>
+
+      <div class="input-bar">
+        <div class="input-wrap">
+          <button class="icon-btn" title="Attach file"><i class="ti ti-paperclip"></i></button>
+          <textarea id="msg-input" rows="1" placeholder="Ask anything — I'll pick the right tools automatically…" onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+          <button class="icon-btn" title="Voice"><i class="ti ti-microphone"></i></button>
+        </div>
+        <button class="send-btn" onclick="sendMessage()" title="Send"><i class="ti ti-send"></i></button>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="panel-head">Session stats</div>
+      <div class="stat-row"><div class="stat-label">Messages</div><div class="stat-val" id="msg-count">1</div></div>
+      <div class="stat-row"><div class="stat-label">Tools used</div><div class="stat-val" id="tool-count">0</div></div>
+      <div class="stat-row"><div class="stat-label">Tasks done</div><div class="stat-val" id="task-count">0</div></div>
+
+      <div class="panel-head" style="margin-top:4px">Agent memory</div>
+      <div class="memory-item"><i class="ti ti-user"></i>User context loaded</div>
+      <div class="memory-item"><i class="ti ti-star"></i>Pro plan active</div>
+      <div class="memory-item"><i class="ti ti-clock"></i>Session started</div>
+
+      <div class="panel-head" style="margin-top:4px">Token usage</div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Used</span><span id="token-pct">2%</span></div>
+        <div class="prog-bar"><div class="prog-fill" id="token-bar" style="width:2%"></div></div>
+      </div>
+
+      <div class="panel-head" style="margin-top:4px">Your plan</div>
+      <div class="memory-item"><i class="ti ti-rocket"></i><strong>Pro</strong> — $99/mo</div>
+      <div class="memory-item"><i class="ti ti-infinity"></i>Unlimited messages</div>
+      <div class="memory-item"><i class="ti ti-tools"></i>All 9 tools active</div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
